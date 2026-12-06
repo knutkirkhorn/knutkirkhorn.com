@@ -5,7 +5,7 @@
 ## Run
 
 ```sh
-npm run dev
+bun run dev
 ```
 
 ## Features

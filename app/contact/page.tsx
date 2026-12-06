@@ -6,10 +6,10 @@ export const metadata = {
 
 export default function Contact() {
 	return (
-		<div className="flex mt-32 gap-4 flex-col items-center justify-center">
+		<div className="mt-32 flex flex-col items-center justify-center gap-4">
 			<h1 className="text-2xl font-bold">Send a mail to:</h1>
 			<a
-				className="text-blue-700 font-semibold hover:underline"
+				className="font-semibold text-blue-700 hover:underline"
 				href="mailto:knutkirk@hotmail.com"
 			>
 				knutkirk@hotmail.com
