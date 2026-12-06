@@ -1,5 +1,4 @@
 import React from 'react';
-import {Linkedin} from 'lucide-react';
 
 import {Button} from '@/components/ui/button';
 import {Icons} from '@/components/icons';
@@ -27,14 +26,14 @@ function LinkButton({
 
 export default function Home() {
 	return (
-		<main className="flex mt-32 flex-col items-center justify-center">
+		<main className="mt-32 flex flex-col items-center justify-center">
 			<h1 className="text-3xl font-bold sm:text-4xl md:text-5xl">
 				Knut Kirkhorn
 			</h1>
-			<p className="text-lg font-medium text-muted-foreground mt-8">
+			<p className="text-muted-foreground mt-8 text-lg font-medium">
 				👋 Welcome to my page
 			</p>
-			<div className="flex mt-16 gap-4">
+			<div className="mt-16 flex gap-4">
 				<LinkButton
 					href="https://github.com/knutkirkhorn"
 					aria-label="GitHub profile"
@@ -51,7 +50,7 @@ export default function Home() {
 					href="https://www.linkedin.com/in/knut-aasgaard-kirkhorn/"
 					aria-label="LinkedIn profile"
 				>
-					<Linkedin className="h-4 w-4" />
+					<Icons.LinkedIn className="h-4 w-4" />
 				</LinkButton>
 			</div>
 		</main>

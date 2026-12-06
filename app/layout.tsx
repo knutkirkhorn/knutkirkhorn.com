@@ -22,13 +22,13 @@ export const viewport: Viewport = {
 	],
 };
 
-export default function RootLayout({children}: {children: React.ReactNode}) {
+export default function RootLayout({children}: LayoutProps<'/'>) {
 	return (
 		<html lang="en">
 			<body
 				className={cn(
 					inter.className,
-					'flex min-h-screen flex-col p-8 bg-gradient-to-b from-slate-100 to-slate-200 dark:from-gray-900 dark:to-black',
+					'flex min-h-screen flex-col bg-gradient-to-b from-slate-100 to-slate-200 p-8 dark:from-gray-900 dark:to-black',
 				)}
 			>
 				{/* <ThemeProvider attribute="class" defaultTheme="system" enableSystem> */}
